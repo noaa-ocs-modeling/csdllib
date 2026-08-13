@@ -3,7 +3,7 @@
 """
 from csdllib.oper.sys import msg
 import matplotlib
-matplotlib.use('Agg',warn=False)
+matplotlib.use('Agg')
 
 #==============================================================================
 def set():

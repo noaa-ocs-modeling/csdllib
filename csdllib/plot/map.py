@@ -3,7 +3,7 @@
 """
 import csdllib as cs
 import matplotlib
-matplotlib.use('Agg',warn=False)
+matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import matplotlib.tri    as tri
 import matplotlib.patches as patches

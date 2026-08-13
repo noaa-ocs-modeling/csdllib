@@ -1,23 +1,44 @@
-csdllib/oper/__pycache__/__init__.cpython-37.pyc
-csdllib/oper/__pycache__/sys.cpython-37.pyc
-csdllib/oper/__pycache__/transfer.cpython-37.pyc
-csdllib/plot/__pycache__/__init__.cpython-37.pyc
-csdllib/plot/__pycache__/map.cpython-37.pyc
-csdllib/plot/__pycache__/scatter.cpython-37.pyc
-csdllib/plot/__pycache__/series.cpython-37.pyc
-csdllib/plot/__pycache__/track.cpython-37.pyc
-csdllib/__pycache__/__init__.cpython-37.pyc
-csdllib/data/__pycache__/__init__.cpython-37.pyc
-csdllib/data/__pycache__/atcf.cpython-37.pyc
-csdllib/data/__pycache__/coops.cpython-37.pyc
-csdllib/data/__pycache__/parse.cpython-37.pyc
-csdllib/data/__pycache__/usgs.cpython-37.pyc
-csdllib/methods/__pycache__/__init__.cpython-37.pyc
-csdllib/methods/__pycache__/convert.cpython-37.pyc
-csdllib/methods/__pycache__/interp.cpython-37.pyc
-csdllib/methods/__pycache__/statistics.cpython-37.pyc
-csdllib/models/__pycache__/__init__.cpython-37.pyc
-csdllib/models/__pycache__/adcirc.cpython-37.pyc
-csdllib/models/__pycache__/estofs.cpython-37.pyc
-csdllib/models/__pycache__/etss.cpython-37.pyc
-csdllib/models/__pycache__/nyhops.cpython-37.pyc
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+wheels/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# IDEs / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Temporary / log files
+*.log
+*.tmp
