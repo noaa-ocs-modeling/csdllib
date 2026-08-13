@@ -70,7 +70,11 @@ def config ( iniFile ):
         f.close()
 
     config = ConfigParser(allow_no_value=True)
-    config.readfp( io.StringIO(sample_config) )
+    # Cross-version compatible config parser reader
+    if hasattr(config, 'read_file'):
+        config.read_file(io.StringIO(sample_config))
+    else:
+        config.readfp(io.StringIO(sample_config))
     config = removeInlineComments(config, '#') 
 
     dictionary = {}
