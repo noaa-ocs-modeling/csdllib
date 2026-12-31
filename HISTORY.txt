@@ -14,3 +14,15 @@ V2.0.0  (Based on initial baseline)      			      08/12/2022
 - This is a merge from v2.0.0 branch to the master branch. This includes code
   fixes to comply with the new coops website for requesting the station data.
   Added code functionality to retry in case the station download did not work.
+
+Updated V2.0.0  (Based on V2.0.0)                                     12/31/2026
+================================================================================
+- Changed csdllib/methods/statistics.py (issue #1):
+    - Corrected the formula for VEXP to use variances instead of standard
+      deviations, changed it from percent to unitless, and renamed it PBRNSE.
+    - Renamed SKIL to WIA and RVAL to CC.
+    - Metrics now use only the times when both data and model are valid.
+    - Added definitions and references.
+- Added a metrics section to README.md.
+- Code that reads the keys 'vexp', 'skil' or 'rval', such as autoval, must be
+  updated to use 'pbrnse', 'wia' and 'cc'.
